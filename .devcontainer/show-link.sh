@@ -110,6 +110,8 @@ NAME="${CHAR}-${RANDOM_ID}"
 
 LINK="vless://${UUID}@20.90.66.7:443?encryption=none&security=tls&sni=${HOST}&type=xhttp&mode=packet-up&path=%2F#${NAME}
 
+vless://${UUID}@20.207.70.99:443?encryption=none&security=tls&sni=${HOST}&type=xhttp&mode=packet-up&path=%2F#${NAME}
+
 vless://${UUID}@20.103.221.187:443?encryption=none&security=tls&sni=${HOST}&type=xhttp&mode=packet-up&path=%2F#${NAME}"
 
 echo ""
